@@ -94,7 +94,7 @@ My research is dedicated to building responsible AI by addressing real-world dat
   - Fahong Zhang, Weijie Jin, **Lixu Wang**, Ning Luo, Xiao Wang, Wei Dong
   - International Conference on Very Large Data Bases, **VLDB**
 - **CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking**
-  - Jiaqi Wu, JIANHUA LIU, Kangqing Shen, **Lixu Wang**, Chengxi Hu, Liming Wu, Jing Liu
+  - Jiaqi Wu, JIANHUA LIU, Kangqing Shen, **Lixu Wang**#, Chengxi Hu, Liming Wu, Jing Liu#
   - The Forty-First AAAI Conference on Artificial Intelligence, **AAAI**
 - **A bilingual dataset for multi-scenario public health applications via counterfactual, dialogic, and adaptive modes**
   - Zhaokun Yan, Shan Xu, Gauden Galea, Fei Wu, Tianqi Chen, **Lixu Wang**, Zhaohan Liu, Zihan Hu, Linyuan Zhang, Yihan Wei, Chengxiao Dai, Lijie Feng, Zhuoqun Fu, Hongjie Yi, Boning Liu, Fan Wu
