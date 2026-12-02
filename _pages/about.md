@@ -28,6 +28,7 @@ My research is dedicated to building responsible AI by addressing real-world dat
 
 # 🔥 News
 - *2026.11*: &nbsp; 🎉Our paper about efficient generative object grounding has been accepted by **AAAI 2027**.
+- *2026.10*: &nbsp; 🎉Our paper about public health data has been accepted by **Nature Scientific Data**.
 - *2026.09*: &nbsp; 🎉Our papers about privacy-preserving data valuation and retrieval have been accepted by **ICDE 2027** and **VLDB 2027**.
 - *2026.06*: &nbsp; 🎉Our paper about harmful fine-tuning defense has been accepted by **CCS 2026**.
 - *2026.03*: &nbsp; 🎉Our paper about audio privacy leakage has been accepted by **IEEE SP 2026**.
@@ -95,6 +96,9 @@ My research is dedicated to building responsible AI by addressing real-world dat
 - **CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking**
   - Jiaqi Wu, JIANHUA LIU, Kangqing Shen, **Lixu Wang**, Chengxi Hu, Liming Wu, Jing Liu
   - The Forty-First AAAI Conference on Artificial Intelligence, **AAAI**
+- **A bilingual dataset for multi-scenario public health applications via counterfactual, dialogic, and adaptive modes**
+  - Zhaokun Yan, Shan Xu, Gauden Galea, Fei Wu, Tianqi Chen, **Lixu Wang**, Zhaohan Liu, Zihan Hu, Linyuan Zhang, Yihan Wei, Chengxiao Dai, Lijie Feng, Zhuoqun Fu, Hongjie Yi, Boning Liu, Fan Wu
+  - **Nature Scientific Data**
 
 
 ## Year 2026
