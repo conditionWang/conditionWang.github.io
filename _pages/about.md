@@ -60,16 +60,8 @@ My research is dedicated to building responsible AI by addressing real-world dat
 \* denotes equal contribution, \** denotes alphabetical ordering, # denotes corresponding author
 
 
-## Year 2027
-- **SecDVA: A Maliciously Secure Multi-Party Framework for Data Value Assessment in Modern Machine Learning Data Markets**
-  - **Lixu Wang**\*, Xinpeng Yang\*, Meng Hao, Guangyi Zhang, Tianwei Zhang, Wei Dong, Chenkai Weng
-  - IEEE Conference on Data Engineering, **ICDE**
-- **HNSecW: A Logarithmic-Time MPC Protocol for Approximate Nearest Neighbor Search**
-  - Fahong Zhang, Weijie Jin, **Lixu Wang**, Ning Luo, Xiao Wang, Wei Dong
-  - International Conference on Very Large Data Bases, **VLDB**
-- **CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking**
-  - Jiaqi Wu, JIANHUA LIU, Kangqing Shen, **Lixu Wang**, Chengxi Hu, Liming Wu, Jing Liu
-  - The Forty-First AAAI Conference on Artificial Intelligence, **AAAI**
+## Preprint
+
 - [**On Unlearning for Time-series Forecasting**](https://arxiv.org/abs/2610.02865)
   - Zeyu Shi\*, Yanhui Luo\*, Ziming Hong, Chongyang Gao, Kezhen Chen, Shanshan Ye, **Lixu Wang**#
   - Preprint
@@ -91,6 +83,19 @@ My research is dedicated to building responsible AI by addressing real-world dat
 - [**Suppressing Pressure, Amplifying Evidence: Self-Guided Attention Steering to Mitigate Sycophancy and Stubbornness**](https://arxiv.org/abs/2610.04329)
   - Yinghao He, Mengyu Xu, Haixiang Sun, Donghan Li, Yibo Wang, **Lixu Wang**, Kezhen Chen, Chi Li, Chunwei Liu, Bharat Bhargava, Chongyang Gao
   - Preprint
+
+
+## Year 2027
+- **SecDVA: A Maliciously Secure Multi-Party Framework for Data Value Assessment in Modern Machine Learning Data Markets**
+  - **Lixu Wang**\*, Xinpeng Yang\*, Meng Hao, Guangyi Zhang, Tianwei Zhang, Wei Dong, Chenkai Weng
+  - IEEE Conference on Data Engineering, **ICDE**
+- **HNSecW: A Logarithmic-Time MPC Protocol for Approximate Nearest Neighbor Search**
+  - Fahong Zhang, Weijie Jin, **Lixu Wang**, Ning Luo, Xiao Wang, Wei Dong
+  - International Conference on Very Large Data Bases, **VLDB**
+- **CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking**
+  - Jiaqi Wu, JIANHUA LIU, Kangqing Shen, **Lixu Wang**, Chengxi Hu, Liming Wu, Jing Liu
+  - The Forty-First AAAI Conference on Artificial Intelligence, **AAAI**
+
 
 ## Year 2026
 - [**The Person Behind the Sound: Demystifying Audio Private Attribute Profiling via Multimodal Large Language Models**](https://arxiv.org/abs/2507.10016)
