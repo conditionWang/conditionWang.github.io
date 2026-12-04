@@ -1,17 +1,18 @@
 ---
 permalink: /lab/
-title: "LIXU's Lab"
+layout: lab
+title: "Lixu's Lab"
 excerpt: "Research group of Lixu Wang."
 author_profile: false
 ---
 
 <div class="lab-page">
-  <header class="lab-topline">
+  <header class="lab-header">
+    <img src="{{ '/images/lab_logo.png' | relative_url }}" width="2172" height="724" alt="Let AI X TRUST" class="lab-wordmark">
     <div class="lab-masthead">
       <h1>Lixu's Lab</h1>
-      <p>School of AI <span aria-hidden="true">/</span> CUHK (Shenzhen)</p>
+      <p>School of AI <span aria-hidden="true">&middot;</span> CUHK (Shenzhen)</p>
     </div>
-    <img src="{{ '/images/lab_logo.png' | relative_url }}" width="2172" height="724" alt="Let AI X TRUST" class="lab-topline__image">
   </header>
 
   <div class="lab-overview">
@@ -25,10 +26,14 @@ author_profile: false
   <section class="lab-section" id="pi">
     <h2 class="lab-section__title">Principal Investigator</h2>
     <article class="lab-profile">
-      <img src="{{ '/images/profile.png' | relative_url }}" width="72" height="88" loading="lazy" alt="Lixu Wang" class="lab-profile__photo">
+      <header class="lab-profile__identity">
+        <img src="{{ '/images/profile.png' | relative_url }}" width="72" height="90" alt="Lixu Wang" class="lab-profile__photo">
+        <div>
+          <h3>Lixu Wang</h3>
+          <p class="lab-profile__role">Assistant Professor, School of AI, CUHK (Shenzhen)</p>
+        </div>
+      </header>
       <div class="lab-profile__body">
-        <h3>Lixu Wang</h3>
-        <p class="lab-profile__role">Assistant Professor, School of AI, CUHK (Shenzhen)</p>
         <p>
           Lixu Wang is an assistant professor in the School of AI at The Chinese University of Hong Kong (Shenzhen). Previously, he was a research fellow at Nanyang Technological University (NTU) and worked with Prof. Wei Dong. He received his Ph.D. in Computer Science at Northwestern University (NU), advised by Prof. Xiao Wang and Prof. Qi Zhu, and supported by the IBM PhD Fellowship. Before Northwestern, he obtained his B.E. from Zhejiang University (ZJU) in July 2020 under the supervision of Prof. Xiaoyu Ji and Prof. Wenyuan Xu.
         </p>
@@ -76,11 +81,11 @@ author_profile: false
 
     <div class="lab-roster-group">
       <h3>Research Assistants</h3>
-      <ul class="lab-assistants">
+      <dl class="lab-assistants">
         {% for member in site.data.lab_members.research_assistants %}
-        <li><strong>{{ member.name | escape }}</strong><span>{{ member.affiliation | escape }}</span></li>
+        <div><dt>{{ member.name | escape }}</dt><dd>{{ member.affiliation | escape }}</dd></div>
         {% endfor %}
-      </ul>
+      </dl>
     </div>
   </section>
 </div>

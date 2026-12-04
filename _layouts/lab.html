@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | CUHK (Shenzhen)</title>
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/images/profile.png' | relative_url }}">
+  <style>{% include lab.css %}</style>
+</head>
+<body>
+  <main>{{ content }}</main>
+  {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+</body>
+</html>
