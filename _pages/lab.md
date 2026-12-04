@@ -23,15 +23,15 @@ author_profile: false
     <h2 class="lab-section__title">Principal Investigator</h2>
     <article class="lab-profile">
       <header class="lab-profile__identity">
-        <img src="{{ '/images/profile.png' | relative_url }}" width="72" height="90" alt="Lixu Wang" class="lab-profile__photo">
+        <img src="{{ '/images/profile.png' | relative_url }}" width="144" height="180" alt="Lixu Wang" class="lab-profile__photo">
         <h3>Lixu Wang</h3>
       </header>
       <div class="lab-profile__body">
         <p>
-          Lixu Wang is an assistant professor in the School of AI at The Chinese University of Hong Kong (Shenzhen). Previously, he was a research fellow at Nanyang Technological University (NTU) and worked with Prof. Wei Dong. He received his Ph.D. in Computer Science at Northwestern University (NU), advised by Prof. Xiao Wang and Prof. Qi Zhu, and supported by the IBM PhD Fellowship. Before Northwestern, he obtained his B.E. from Zhejiang University (ZJU) in July 2020 under the supervision of Prof. Xiaoyu Ji and Prof. Wenyuan Xu.
+          Lixu Wang is an assistant professor in the School of AI at The Chinese University of Hong Kong (Shenzhen). His work in federated learning and machine unlearning asks how AI models can learn from data held by different owners, protect their privacy, and forget data when its use is no longer authorized.
         </p>
         <p>
-          His research is dedicated to building responsible AI by addressing real-world data concerns. By enabling AI to learn effectively from broader datasets at lower cost, we empower the creation of useful models capable of transforming multiple domains. At the same time, policymakers worldwide are raising the bar for data governance. AI systems built with these data concerns addressed can support lawful data use, protect data owners’ rights, and maintain compliance across their full lifecycle. To this end, he develops novel methods in domain generalization, federated learning, continual learning, machine unlearning, and multi-party computation, drawing on optimization theory, information theory, and cryptography.
+          Before joining CUHK (Shenzhen), he worked with Wei Dong as a research fellow at Nanyang Technological University. He earned his Ph.D. in computer science at Northwestern University under Xiao Wang and Qi Zhu, with support from an IBM PhD Fellowship. He holds a B.E. from Zhejiang University.
         </p>
         <div class="lab-profile__links">
           <a href="/#about-me" target="_self">Homepage</a>
