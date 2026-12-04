@@ -22,7 +22,7 @@ author_profile: false
     <h2 class="lab-section__title">Principal Investigator</h2>
     <article class="lab-profile">
       <div class="lab-profile__portrait">
-        <img src="{{ '/images/profile.png' | relative_url }}" width="128" height="160" alt="Lixu Wang" class="lab-profile__photo">
+        <img src="{{ '/images/profile.png' | relative_url }}" width="112" height="140" alt="Lixu Wang" class="lab-profile__photo">
       </div>
       <div class="lab-profile__links">
         <a href="/#about-me" target="_self">Homepage</a>
