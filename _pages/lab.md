@@ -11,16 +11,12 @@ author_profile: false
     <img src="{{ '/images/lab_logo.png' | relative_url }}" width="2172" height="724" alt="Let AI X TRUST" class="lab-wordmark">
     <div class="lab-masthead">
       <h1>Lixu's Lab</h1>
-      <p>School of AI <span aria-hidden="true">&middot;</span> CUHK (Shenzhen)</p>
     </div>
   </header>
 
   <div class="lab-overview">
     <p class="lab-lead">Lixu's Lab at CUHK (SZ) focuses on <strong>Data-centric Responsible AI</strong>, aiming to build trustworthy, secure, and governable AI systems by addressing fundamental challenges surrounding data throughout the AI lifecycle.</p>
-    <div class="lab-overview__columns">
-      <p>Our research spans data privacy and ownership protection, data usage authorization and verification, data valuation, robust and collaborative learning, machine unlearning, and AI agent safety.</p>
-      <p>By integrating machine learning, optimization theory, information theory, and cryptography, we develop principled and practical solutions that enable AI systems to learn effectively from diverse, distributed, and evolving data while respecting data owners’ rights, ensuring regulatory compliance, and maintaining reliability in real-world applications, particularly for foundation models, autonomous agents, and embodied AI systems.</p>
-    </div>
+    <p>By integrating machine learning, optimization theory, information theory, and cryptography, we develop principled and practical solutions that enable AI systems to learn effectively from diverse, distributed, and evolving data while respecting data owners’ rights, ensuring regulatory compliance, and maintaining reliability in real-world applications, particularly for foundation models, autonomous agents, and embodied AI systems.</p>
   </div>
 
   <section class="lab-section" id="pi">
