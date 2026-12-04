@@ -82,7 +82,6 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   gap: .25rem 1.2rem;
   margin-top: 1rem;
   padding-top: .45rem;
-  border-top: 1px solid var(--rule);
 }
 .lab-profile__links a { padding-block: .3rem; font-size: .9375rem; font-weight: 600; }
 
