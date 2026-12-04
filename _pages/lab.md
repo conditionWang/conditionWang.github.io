@@ -24,10 +24,7 @@ author_profile: false
     <article class="lab-profile">
       <header class="lab-profile__identity">
         <img src="{{ '/images/profile.png' | relative_url }}" width="72" height="90" alt="Lixu Wang" class="lab-profile__photo">
-        <div>
-          <h3>Lixu Wang</h3>
-          <p class="lab-profile__role">Assistant Professor, School of AI, CUHK (Shenzhen)</p>
-        </div>
+        <h3>Lixu Wang</h3>
       </header>
       <div class="lab-profile__body">
         <p>
