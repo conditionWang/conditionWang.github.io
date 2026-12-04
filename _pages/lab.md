@@ -28,7 +28,7 @@ author_profile: false
       </header>
       <div class="lab-profile__body">
         <p>
-          Lixu Wang is an assistant professor in the School of AI at The Chinese University of Hong Kong (Shenzhen). His work in federated learning and machine unlearning asks how AI models can learn from data held by different owners, protect their privacy, and forget data when its use is no longer authorized.
+          Lixu Wang is an assistant professor in the School of AI at The Chinese University of Hong Kong (Shenzhen). His recent research interests lie in (1) regulate the data usage in AI: IP protection, data valuation, machine unlearning, dual-use risk prevention; (2) protecting data privacy in AI: federated learning, multi-party computation, differential privacy; (3) enable safe data utilization in special domains: AI for healthcare, AI for science, embodied AI safety.
         </p>
         <p>
           Before joining CUHK (Shenzhen), he worked with Wei Dong as a research fellow at Nanyang Technological University. He earned his Ph.D. in computer science at Northwestern University under Xiao Wang and Qi Zhu, with support from an IBM PhD Fellowship. He holds a B.E. from Zhejiang University.
@@ -52,7 +52,7 @@ author_profile: false
         {% for member in site.data.lab_members.phd %}
         <article class="lab-member-card">
           {% if member.photo %}
-          <img src="{{ member.photo | relative_url }}" alt="{{ member.name | escape }}" class="lab-member-card__photo">
+          <img src="{{ member.photo | relative_url }}" width="64" height="80" alt="{{ member.name | escape }}" class="lab-member-card__photo"{% if member.photo_position %} style="object-position: {{ member.photo_position | escape }}"{% endif %}>
           {% else %}
           <div class="lab-member-card__photo" aria-hidden="true"></div>
           {% endif %}

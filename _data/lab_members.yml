@@ -1,5 +1,6 @@
 phd:
   - name: Liangshun Zou
+    photo: /images/Liangshun_Zou.jpg
     research: Security and privacy for generative models
     cohort: Fall 2026
     degree: B.E., Tongji University
@@ -8,6 +9,8 @@ phd:
     cohort: Fall 2027
     degree: B.S., Zhejiang University
   - name: Xu Zhu
+    photo: /images/Xu_Zhu.jpg
+    photo_position: "84% center"
     research: Embodied AI safety
     cohort: Fall 2027
     degree: M.S., University of Science and Technology of China

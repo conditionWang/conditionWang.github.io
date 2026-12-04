@@ -96,13 +96,13 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 }
 .lab-member-card {
   display: grid;
-  grid-template-columns: 2.9rem minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: start;
   gap: .85rem;
   padding: 1rem 0 .5rem;
   border-top: 1px solid var(--rule);
 }
-.lab-member-card__photo { width: 2.9rem; height: 3.65rem; background: #e7ecec; }
+.lab-member-card__photo { width: 4rem; height: 5rem; background: #e7ecec; }
 .lab-member-card h4 { font-size: 1.06rem; }
 .lab-member-card p { color: var(--muted); font-size: .94rem; line-height: 1.45; }
 .lab-member-card p + p { margin-top: .4rem; }
