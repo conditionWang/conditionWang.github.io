@@ -7,22 +7,25 @@ author_profile: false
 
 <div class="lab-page">
   <header class="lab-topline">
-    <img src="/images/lab_logo.png" alt="LetAI TRUST" class="lab-topline__image">
+    <div class="lab-masthead">
+      <h1>Lixu's Lab</h1>
+      <p>School of AI <span aria-hidden="true">/</span> CUHK (Shenzhen)</p>
+    </div>
+    <img src="{{ '/images/lab_logo.png' | relative_url }}" width="2172" height="724" alt="Let AI X TRUST" class="lab-topline__image">
   </header>
 
-  <section class="lab-hero">
-    <p>
-      Lixu's Lab at CUHK (SZ) focuses on <strong>Data-centric Responsible AI</strong>, aiming to build trustworthy, secure, and governable AI systems by addressing fundamental challenges surrounding data throughout the AI lifecycle. Our research spans data privacy and ownership protection, data usage authorization and verification, data valuation, robust and collaborative learning, machine unlearning, and AI agent safety.
-    </p>
-    <p>
-      By integrating machine learning, optimization theory, information theory, and cryptography, we develop principled and practical solutions that enable AI systems to learn effectively from diverse, distributed, and evolving data while respecting data owners’ rights, ensuring regulatory compliance, and maintaining reliability in real-world applications, particularly for foundation models, autonomous agents, and embodied AI systems.
-    </p>
-  </section>
+  <div class="lab-overview">
+    <p class="lab-lead">Lixu's Lab at CUHK (SZ) focuses on <strong>Data-centric Responsible AI</strong>, aiming to build trustworthy, secure, and governable AI systems by addressing fundamental challenges surrounding data throughout the AI lifecycle.</p>
+    <div class="lab-overview__columns">
+      <p>Our research spans data privacy and ownership protection, data usage authorization and verification, data valuation, robust and collaborative learning, machine unlearning, and AI agent safety.</p>
+      <p>By integrating machine learning, optimization theory, information theory, and cryptography, we develop principled and practical solutions that enable AI systems to learn effectively from diverse, distributed, and evolving data while respecting data owners’ rights, ensuring regulatory compliance, and maintaining reliability in real-world applications, particularly for foundation models, autonomous agents, and embodied AI systems.</p>
+    </div>
+  </div>
 
   <section class="lab-section" id="pi">
     <h2 class="lab-section__title">Principal Investigator</h2>
-    <article class="lab-profile lab-profile--pi">
-      <img src="{{ '/images/profile.png' | relative_url }}" alt="Lixu Wang" class="lab-profile__photo">
+    <article class="lab-profile">
+      <img src="{{ '/images/profile.png' | relative_url }}" width="72" height="88" loading="lazy" alt="Lixu Wang" class="lab-profile__photo">
       <div class="lab-profile__body">
         <h3>Lixu Wang</h3>
         <p class="lab-profile__role">Assistant Professor, School of AI, CUHK (Shenzhen)</p>
@@ -34,9 +37,9 @@ author_profile: false
         </p>
         <div class="lab-profile__links">
           <a href="/#about-me" target="_self">Homepage</a>
-          <a href="mailto:wanglixu4334@gmail.com">Email</a>
-          <a href="https://scholar.google.com/citations?user=xuSbmssAAAAJ&amp;hl=en&amp;oi=sra">Google Scholar</a>
-          <a href="https://github.com/conditionWang">GitHub</a>
+          <a href="mailto:{{ site.author.email | escape }}">Email</a>
+          <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+          <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
         </div>
       </div>
     </article>
@@ -57,8 +60,8 @@ author_profile: false
           {% endif %}
           <div class="lab-member-card__body">
             <h4>{{ member.name | escape }}</h4>
-            <p>{{ member.research | escape }}</p>
-            <p>Cohort: {{ member.cohort | escape }}</p>
+            <p class="lab-member-card__cohort">Cohort: {{ member.cohort | escape }}</p>
+            <p class="lab-member-card__research">{{ member.research | escape }}</p>
             <p>{{ member.degree | escape }}</p>
             {% if member.advising %}<p>{{ member.advising | escape }}</p>{% endif %}
           </div>
@@ -73,9 +76,9 @@ author_profile: false
 
     <div class="lab-roster-group">
       <h3>Research Assistants</h3>
-      <ul class="lab-roster lab-assistants">
+      <ul class="lab-assistants">
         {% for member in site.data.lab_members.research_assistants %}
-        <li><strong>{{ member.name | escape }}</strong><br>{{ member.affiliation | escape }}</li>
+        <li><strong>{{ member.name | escape }}</strong><span>{{ member.affiliation | escape }}</span></li>
         {% endfor %}
       </ul>
     </div>
