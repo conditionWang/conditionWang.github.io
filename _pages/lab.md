@@ -22,10 +22,13 @@ author_profile: false
   <section class="lab-section" id="pi">
     <h2 class="lab-section__title">Principal Investigator</h2>
     <article class="lab-profile">
-      <header class="lab-profile__identity">
+      <div class="lab-profile__portrait">
         <img src="{{ '/images/profile.png' | relative_url }}" width="144" height="180" alt="Lixu Wang" class="lab-profile__photo">
-        <h3>Lixu Wang</h3>
-      </header>
+      </div>
+      <div class="lab-profile__links">
+        <a href="/#about-me" target="_self">Homepage</a>
+        <a href="mailto:{{ site.author.email | escape }}">Email</a>
+      </div>
       <div class="lab-profile__body">
         <p markdown="span">
           Lixu Wang is an assistant professor in the School of AI at [The Chinese University of Hong Kong (Shenzhen)](https://www.cuhk.edu.cn/en). His recent research interests lie in (1) regulating data usage in AI: IP protection, data valuation, machine unlearning, dual-use risk prevention; (2) protecting data privacy in AI: federated learning, multi-party computation, differential privacy; (3) enabling safe data utilization in special domains: AI for healthcare, AI for science, embodied AI safety.
@@ -33,12 +36,6 @@ author_profile: false
         <p markdown="span">
           Before joining CUHK (Shenzhen), he worked with [Prof. Wei Dong](https://weidong.hk/) as a research fellow at [Nanyang Technological University](https://www.ntu.edu.sg/). He earned his Ph.D. in computer science at [Northwestern University](https://www.northwestern.edu/) under [Prof. Xiao Wang](https://wangxiao1254.github.io/) and [Prof. Qi Zhu](https://scholar.google.com/citations?user=TN09YMcAAAAJ&hl=en), with support from an [IBM PhD Fellowship](https://research.ibm.com/university/awards/fellowships-awardees.html). He holds a B.E. from [Zhejiang University](https://www.zju.edu.cn/english/) under the supervision of [Prof. Xiaoyu Ji](https://sites.google.com/site/xiaoyuijh) and [Prof. Wenyuan Xu](https://scholar.google.com/citations?hl=en&user=FCsdj0YAAAAJ&view_op=list_works).
         </p>
-        <div class="lab-profile__links">
-          <a href="/#about-me" target="_self">Homepage</a>
-          <a href="mailto:{{ site.author.email | escape }}">Email</a>
-          <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
-          <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
-        </div>
       </div>
     </article>
   </section>
