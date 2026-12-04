@@ -3,18 +3,19 @@ phd:
     photo: /images/Liangshun_Zou.jpg
     research: Security and privacy for generative models
     cohort: Fall 2026
-    degree: B.E., Tongji University
+    degree: "B.E., [Tongji University](https://en.tongji.edu.cn/)"
   - name: Yanhui Luo
+    photo: /images/Yanhui_Luo.jpg
     research: Data governance for responsible AI
     cohort: Fall 2027
-    degree: B.S., Zhejiang University
+    degree: "B.S., [Zhejiang University](https://www.zju.edu.cn/english/)"
   - name: Xu Zhu
     photo: /images/Xu_Zhu.jpg
     photo_position: "84% center"
     research: Embodied AI safety
     cohort: Fall 2027
-    degree: M.S., University of Science and Technology of China
-    advising: Co-advised with Prof. Shuquan Ye (SLAI)
+    degree: "M.S., [USTC](https://en.ustc.edu.cn/)"
+    advising: "Co-advised with [Prof. Shuquan Ye](https://shuquanye.com/) (SLAI)"
 
 research_assistants:
   - name: Yipan Wei
