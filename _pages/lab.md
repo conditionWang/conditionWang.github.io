@@ -10,7 +10,6 @@ author_profile: false
   <header class="lab-header">
     <img src="{{ '/images/lab_logo.png' | relative_url }}" width="2172" height="724" alt="Let AI X TRUST" class="lab-wordmark">
     <div class="lab-masthead">
-      <h1>Lixu's Lab</h1>
     </div>
   </header>
 
@@ -23,7 +22,7 @@ author_profile: false
     <h2 class="lab-section__title">Principal Investigator</h2>
     <article class="lab-profile">
       <div class="lab-profile__portrait">
-        <img src="{{ '/images/profile.png' | relative_url }}" width="144" height="180" alt="Lixu Wang" class="lab-profile__photo">
+        <img src="{{ '/images/profile.png' | relative_url }}" width="128" height="160" alt="Lixu Wang" class="lab-profile__photo">
       </div>
       <div class="lab-profile__links">
         <a href="/#about-me" target="_self">Homepage</a>
