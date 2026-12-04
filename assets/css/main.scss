@@ -113,7 +113,6 @@ h1:before, .anchor:before {
     --lab-muted: #5f6f7a;
     --lab-blue: #224b8d;
     --lab-teal: #14746f;
-    --lab-gold: #b7791f;
     --lab-line: #dbe5ea;
     --lab-soft: #f5f8f9;
 
@@ -276,20 +275,11 @@ body.layout-lab {
     margin: 0 0 3em;
 }
 
-.lab-section__header {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1em;
-    margin-bottom: 1.1em;
-    padding-bottom: 0.75em;
+.lab-page .lab-section__title {
+    margin-bottom: 0.65em;
+    padding-bottom: 0.3em;
     border-bottom: 1px solid var(--lab-line);
-}
-
-.lab-section__eyebrow {
-    margin: 0;
-    color: var(--lab-gold) !important;
-    font-size: 0.9em !important;
+    font-size: 1.9em;
     font-weight: 700;
 }
 
@@ -381,6 +371,23 @@ body.layout-lab {
     gap: 1em;
 }
 
+.lab-assistants {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        margin: 0;
+        padding-bottom: 0.5em;
+        border-bottom: 1px solid var(--lab-line);
+        color: var(--lab-muted);
+    }
+
+    strong {
+        color: var(--lab-ink);
+    }
+}
+
 .lab-member-card {
     display: grid;
     grid-template-columns: 72px 1fr;
@@ -438,9 +445,8 @@ body.layout-lab {
         max-width: 92% !important;
     }
 
-    .lab-section__header,
     .lab-roster {
-        display: block;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .lab-profile__photo {

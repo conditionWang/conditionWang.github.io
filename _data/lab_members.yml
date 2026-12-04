@@ -1,0 +1,38 @@
+phd:
+  - name: Liangshun Zou
+    research: Security and privacy for generative models
+    cohort: Fall 2026
+    degree: B.E., Tongji University
+  - name: Yanhui Luo
+    research: Data governance for responsible AI
+    cohort: Fall 2027
+    degree: B.S., Zhejiang University
+  - name: Xu Zhu
+    research: Embodied AI safety
+    cohort: Fall 2027
+    degree: M.S., University of Science and Technology of China
+    advising: Co-advised with Prof. Shuquan Ye (SLAI)
+
+research_assistants:
+  - name: Yipan Wei
+    affiliation: Wuhan University
+  - name: Xuanyue Zhao
+    affiliation: NTU
+  - name: Kaixiang Yao
+    affiliation: Duke University
+  - name: Tianhao Qian
+    affiliation: Southeast University
+  - name: Zeyu Shi
+    affiliation: University of Macau
+  - name: Zhecheng Shi
+    affiliation: Northeast University
+  - name: Xichen Yan
+    affiliation: Jinan University
+  - name: Zilu Su
+    affiliation: Nankai University
+  - name: Jiahe Yu
+    affiliation: CUHK (SZ)
+  - name: Xinmu Yan
+    affiliation: CUHK (SZ)
+  - name: Yixue Wang
+    affiliation: CUHK (SZ)

@@ -12,26 +12,25 @@ author_profile: false
 
   <section class="lab-hero">
     <p>
-      LIXU's Lab studies trustworthy machine learning systems that can learn from broad,
-      distributed, and evolving data while respecting privacy, ownership, and
-      governance requirements.
+      Lixu's Lab at CUHK (SZ) focuses on <strong>Data-centric Responsible AI</strong>, aiming to build trustworthy, secure, and governable AI systems by addressing fundamental challenges surrounding data throughout the AI lifecycle. Our research spans data privacy and ownership protection, data usage authorization and verification, data valuation, robust and collaborative learning, machine unlearning, and AI agent safety.
+    </p>
+    <p>
+      By integrating machine learning, optimization theory, information theory, and cryptography, we develop principled and practical solutions that enable AI systems to learn effectively from diverse, distributed, and evolving data while respecting data owners’ rights, ensuring regulatory compliance, and maintaining reliability in real-world applications, particularly for foundation models, autonomous agents, and embodied AI systems.
     </p>
   </section>
 
   <section class="lab-section" id="pi">
-    <div class="lab-section__header">
-      <p class="lab-section__eyebrow">Principal Investigator</p>
-      <h2>PI</h2>
-    </div>
+    <h2 class="lab-section__title">Principal Investigator</h2>
     <article class="lab-profile lab-profile--pi">
-      <img src="/images/profile.jpg" alt="Lixu Wang" class="lab-profile__photo">
+      <img src="{{ '/images/profile.png' | relative_url }}" alt="Lixu Wang" class="lab-profile__photo">
       <div class="lab-profile__body">
         <h3>Lixu Wang</h3>
         <p class="lab-profile__role">Assistant Professor, School of AI, CUHK (Shenzhen)</p>
         <p>
-          Research interests include domain generalization, federated learning,
-          continual learning, machine unlearning, privacy-preserving computation,
-          and responsible data use in AI systems.
+          Lixu Wang is an assistant professor in the School of AI at The Chinese University of Hong Kong (Shenzhen). Previously, he was a research fellow at Nanyang Technological University (NTU) and worked with Prof. Wei Dong. He received his Ph.D. in Computer Science at Northwestern University (NU), advised by Prof. Xiao Wang and Prof. Qi Zhu, and supported by the IBM PhD Fellowship. Before Northwestern, he obtained his B.E. from Zhejiang University (ZJU) in July 2020 under the supervision of Prof. Xiaoyu Ji and Prof. Wenyuan Xu.
+        </p>
+        <p>
+          His research is dedicated to building responsible AI by addressing real-world data concerns. By enabling AI to learn effectively from broader datasets at lower cost, we empower the creation of useful models capable of transforming multiple domains. At the same time, policymakers worldwide are raising the bar for data governance. AI systems built with these data concerns addressed can support lawful data use, protect data owners’ rights, and maintain compliance across their full lifecycle. To this end, he develops novel methods in domain generalization, federated learning, continual learning, machine unlearning, and multi-party computation, drawing on optimization theory, information theory, and cryptography.
         </p>
         <div class="lab-profile__links">
           <a href="/#about-me" target="_self">Homepage</a>
@@ -44,48 +43,41 @@ author_profile: false
   </section>
 
   <section class="lab-section" id="students">
-    <div class="lab-section__header">
-      <p class="lab-section__eyebrow">Group Members</p>
-      <h2>Students</h2>
-    </div>
+    <h2 class="lab-section__title">Group Members</h2>
 
     <div class="lab-roster-group">
       <h3>PhD Students</h3>
       <div class="lab-roster">
+        {% for member in site.data.lab_members.phd %}
         <article class="lab-member-card">
-          <div class="lab-member-card__photo">Photo</div>
+          {% if member.photo %}
+          <img src="{{ member.photo | relative_url }}" alt="{{ member.name | escape }}" class="lab-member-card__photo">
+          {% else %}
+          <div class="lab-member-card__photo" aria-hidden="true"></div>
+          {% endif %}
           <div class="lab-member-card__body">
-            <h4>Name</h4>
-            <p>Research area / cohort / email</p>
+            <h4>{{ member.name | escape }}</h4>
+            <p>{{ member.research | escape }}</p>
+            <p>Cohort: {{ member.cohort | escape }}</p>
+            <p>{{ member.degree | escape }}</p>
+            {% if member.advising %}<p>{{ member.advising | escape }}</p>{% endif %}
           </div>
         </article>
+        {% endfor %}
       </div>
     </div>
 
     <div class="lab-roster-group">
       <h3>MPhil Students</h3>
-      <div class="lab-roster">
-        <article class="lab-member-card">
-          <div class="lab-member-card__photo">Photo</div>
-          <div class="lab-member-card__body">
-            <h4>Name</h4>
-            <p>Research area / cohort / email</p>
-          </div>
-        </article>
-      </div>
     </div>
 
     <div class="lab-roster-group">
       <h3>Research Assistants</h3>
-      <div class="lab-roster">
-        <article class="lab-member-card">
-          <div class="lab-member-card__photo">Photo</div>
-          <div class="lab-member-card__body">
-            <h4>Name</h4>
-            <p>Research area / period / email</p>
-          </div>
-        </article>
-      </div>
+      <ul class="lab-roster lab-assistants">
+        {% for member in site.data.lab_members.research_assistants %}
+        <li><strong>{{ member.name | escape }}</strong><br>{{ member.affiliation | escape }}</li>
+        {% endfor %}
+      </ul>
     </div>
   </section>
 </div>
